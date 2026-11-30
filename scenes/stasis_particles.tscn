@@ -63,8 +63,8 @@ curve = SubResource("Curve_eb6dy")
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_eb6dy"]
 direction = Vector3(0, 0, 0)
-radial_velocity_min = 1.9999776
-radial_velocity_max = 4.9999776
+radial_velocity_min = 4.9999776
+radial_velocity_max = 9.999977
 velocity_limit_curve = SubResource("CurveTexture_trceg")
 gravity = Vector3(0, 0, 0)
 radial_accel_min = -2.2351742e-06
@@ -115,7 +115,7 @@ emission = Color(1.932, 1.872, 0.142, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_onjja"]
 material = SubResource("StandardMaterial3D_v3mpf")
-size = Vector2(4, 4)
+size = Vector2(8, 8)
 
 [node name="StasisParticles" type="Node3D" unique_id=768382227 node_paths=PackedStringArray("stasis_inward_particles", "stasis_outward_particles", "stasis_hit_particles")]
 script = ExtResource("1_3qawi")

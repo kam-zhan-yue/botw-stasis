@@ -76,11 +76,17 @@ func _physics_move(delta: float) -> void:
 
 	velocity = Vector3(
 		move_vector.x,
-		0.0,
+		-9.8, # gravity
 		move_vector.z
 	)
 
-	_rotate_to(velocity, delta)
+	if move_vector.length_squared() > 0.0:
+		_stop_all_attack_anim()
+
+	var target_rotation := velocity
+	target_rotation.y = 0.0
+
+	_rotate_to(target_rotation, delta)
 	move_and_slide()
 
 
@@ -170,3 +176,9 @@ func _get_attack_request(fire: bool) -> AnimationNodeOneShot.OneShotRequest:
 	if fire:
 		return AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE
 	return AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT
+
+
+func _stop_all_attack_anim() -> void:
+	animation_tree.set("parameters/attack_1/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)
+	animation_tree.set("parameters/attack_2/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)
+	animation_tree.set("parameters/attack_3/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)

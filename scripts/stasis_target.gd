@@ -15,6 +15,7 @@ enum State { Idle, Active, Highlight, Stasis }
 @export var stasis_effect_scene: PackedScene
 @export var stasis_release_scene: PackedScene
 @export var stasis_arrow_scene: PackedScene
+@export var hit_particles_scene: PackedScene
 
 var shader_material: ShaderMaterial
 
@@ -99,6 +100,7 @@ func stasis(time: float) -> void:
 	_clear_stasis_arrow()
 	_apply_stasis_vector()
 	_play_stasis_end_particles()
+	_set_trail_color()
 
 func _play_stasis_start_particles() -> void:
 	var stasis_effect := stasis_effect_scene.instantiate() as StasisEffect
@@ -110,14 +112,20 @@ func _play_stasis_end_particles() -> void:
 	var particles := stasis_release_scene.instantiate() as ParticlePlayer
 	Services.level.add_child(particles)
 	particles.global_position = global_position
+	particles.set_emission(_get_stasis_color())
 	particles.play()
 
+func _set_trail_color() -> void:
+	stasis_trail.color = _get_stasis_color()
 
 func _set_state(new_state: State) -> void:
 	state = new_state
 	shader_material.set_shader_parameter("state", state)
 
+
+
 func _on_hit(hit: Hit) -> void:
+	_play_hit_particles(hit.origin_point)
 	if state != State.Stasis:
 		return
 
@@ -129,6 +137,15 @@ func _on_hit(hit: Hit) -> void:
 	shader_material.set_shader_parameter("stasis_weight", stasis_weight)
 
 	_update_stasis_arrow()
+
+func _play_hit_particles(target: Vector3) -> void:
+	var particles := hit_particles_scene.instantiate() as ParticlePlayer
+	Services.level.add_child(particles)
+	particles.global_position = target
+
+	if state == State.Stasis:
+		particles.set_emission(_get_stasis_color())
+	particles.play()
 
 func _get_stasis_weight() -> float:
 	var stasis_weight = min(stasis_launch_magnitude / max_visual_force, 1.0)

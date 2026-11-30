@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bwveinmxy45jr" path="res://scenes/stasis_release_particles.tscn" id="3_xsdet"]
 [ext_resource type="PackedScene" uid="uid://bwu8j2fsplai1" path="res://scenes/stasis_arrow.tscn" id="4_hs4d4"]
 [ext_resource type="PackedScene" uid="uid://dm2c5yb8hwas6" path="res://scenes/stasis_trail.tscn" id="5_xsdet"]
+[ext_resource type="PackedScene" uid="uid://cxwdobk1bxpvp" path="res://scenes/hit_particles.tscn" id="5_yxu8s"]
 [ext_resource type="Texture2D" uid="uid://cfowc3qmqrdd" path="res://textures/grainy-concrete_albedo.png" id="7_hs4d4"]
 
 [sub_resource type="Curve" id="Curve_hs4d4"]
@@ -91,7 +92,7 @@ shader_parameter/noise_texture = SubResource("NoiseTexture2D_jrtjv")
 [sub_resource type="SphereShape3D" id="SphereShape3D_vivmo"]
 radius = 2.4
 
-[node name="Boulder" type="RigidBody3D" unique_id=1052606398 node_paths=PackedStringArray("mesh_instance", "hurtbox", "rigidbody")]
+[node name="Boulder" type="RigidBody3D" unique_id=1052606398 node_paths=PackedStringArray("mesh_instance", "hurtbox", "rigidbody", "stasis_trail")]
 collision_layer = 5
 collision_mask = 5
 script = ExtResource("1_wye2t")
@@ -100,9 +101,11 @@ flash_interval = 1.0
 mesh_instance = NodePath("CSGSphere3D")
 hurtbox = NodePath("Hurtbox")
 rigidbody = NodePath(".")
+stasis_trail = NodePath("Trail")
 stasis_effect_scene = ExtResource("2_c7t8v")
 stasis_release_scene = ExtResource("3_xsdet")
 stasis_arrow_scene = ExtResource("4_hs4d4")
+hit_particles_scene = ExtResource("5_yxu8s")
 
 [node name="Trail" parent="." unique_id=486969577 instance=ExtResource("5_xsdet")]
 color = Color(1.8309997, 0.84857106, 0.29335716, 1)

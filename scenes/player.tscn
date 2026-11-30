@@ -88,99 +88,77 @@ script = ExtResource("2_f1ej7")
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14079154, 0)
 script = ExtResource("3_oprun")
+mouse_sensitivity = 1
 metadata/_custom_type_script = "uid://cqrd0dp40wkvb"
 
 [node name="rogue" parent="." unique_id=391467329 instance=ExtResource("6_fulsm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14079154, 0)
 
-[node name="Skeleton3D" parent="rogue/Rig_Medium" parent_id_path=PackedInt32Array(391467329, 98244793) index="0" unique_id=941210809]
+[node name="Skeleton3D" parent="rogue/Rig_Medium" parent_id_path=PackedInt32Array(391467329, 119850452) index="0" unique_id=1526496285]
 bones/0/rotation = Quaternion(-2.1855692e-08, 1.19209275e-07, -2.6054013e-15, 1)
-bones/0/skin_scale = Vector3(1, 1, 1)
-bones/1/position = Vector3(-2.3665827e-30, 0.38510406, 0)
-bones/1/rotation = Quaternion(0.004604951, 0.043159142, 0.0001989197, 0.99905765)
+bones/1/position = Vector3(-2.3665827e-30, 0.3908585, 0)
+bones/1/rotation = Quaternion(0.0008284744, 0.043157812, 3.5791123e-05, 0.9990679)
 bones/1/scale = Vector3(0.99999994, 1, 0.99999994)
-bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/position = Vector3(0.17094505, 0.11358729, 1.1826271e-08)
-bones/2/rotation = Quaternion(0.9894385, 0.057694323, 0.07135427, 0.11221212)
+bones/2/rotation = Quaternion(0.9919195, 0.058034904, 0.07058725, 0.088006765)
 bones/2/scale = Vector3(0.99999976, 0.99999976, 1.0000011)
-bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/position = Vector3(3.3760443e-09, 0.22707747, -9.313226e-10)
-bones/3/rotation = Quaternion(0.33313888, 5.0981996e-08, -1.7991648e-07, 0.94287777)
+bones/3/rotation = Quaternion(0.2740257, 6.204128e-08, -1.7640859e-07, 0.96172243)
 bones/3/scale = Vector3(1.0000001, 0.99999964, 0.9999998)
-bones/3/skin_scale = Vector3(1, 1, 1)
 bones/4/position = Vector3(2.9569492e-08, 0.14943701, 1.7462298e-09)
-bones/4/rotation = Quaternion(-0.5688845, -0.11211078, 0.048496056, 0.8132956)
+bones/4/rotation = Quaternion(-0.5362535, -0.11405466, 0.04283651, 0.8352178)
 bones/4/scale = Vector3(0.99999994, 1.0000002, 0.9999992)
-bones/4/skin_scale = Vector3(1, 1, 1)
 bones/5/position = Vector3(1.8033743e-08, 0.16565004, 3.7252903e-09)
 bones/5/rotation = Quaternion(1.534902e-05, 0.92026025, -0.39130706, -3.3432939e-06)
 bones/5/scale = Vector3(1, 0.999999, 1.0000017)
-bones/5/skin_scale = Vector3(1, 1, 1)
 bones/6/position = Vector3(-0.17094505, 0.11358729, 1.7414205e-08)
-bones/6/rotation = Quaternion(0.99535215, -0.031005573, 0.031043628, 0.085727215)
+bones/6/rotation = Quaternion(0.99701804, -0.029718742, 0.031451225, 0.06389596)
 bones/6/scale = Vector3(0.9999999, 0.99999976, 1.000001)
-bones/6/skin_scale = Vector3(1, 1, 1)
 bones/7/position = Vector3(9.895302e-10, 0.22707741, -5.5879354e-09)
-bones/7/rotation = Quaternion(0.34363335, -4.923941e-08, 1.9410761e-07, 0.9391039)
+bones/7/rotation = Quaternion(0.28497362, -6.113446e-08, 1.9069574e-07, 0.95853543)
 bones/7/scale = Vector3(1, 0.9999998, 0.9999999)
-bones/7/skin_scale = Vector3(1, 1, 1)
 bones/8/position = Vector3(2.9918738e-08, 0.14943703, -8.614734e-09)
-bones/8/rotation = Quaternion(-0.59731877, 0.113902114, -0.014702952, 0.79373825)
+bones/8/rotation = Quaternion(-0.5650387, 0.11444026, -0.009557624, 0.81703335)
 bones/8/scale = Vector3(0.99999994, 1.0000006, 0.99999946)
-bones/8/skin_scale = Vector3(1, 1, 1)
 bones/9/position = Vector3(2.3555913e-09, 0.16565007, -5.5879354e-09)
 bones/9/rotation = Quaternion(-8.93078e-05, 0.9202216, -0.39139786, 2.0186917e-05)
 bones/9/scale = Vector3(1, 0.9999997, 1.0000018)
-bones/9/skin_scale = Vector3(1, 1, 1)
 bones/10/position = Vector3(0, 0.19197753, 1.8596236e-15)
-bones/10/rotation = Quaternion(0.012286945, 2.3478595e-09, 0.0010635308, 0.99992394)
-bones/10/skin_scale = Vector3(1, 1, 1)
+bones/10/rotation = Quaternion(0.0018538786, -6.4239316e-07, 0.00016046876, 0.99999833)
 bones/11/position = Vector3(3.330669e-16, 0.37498796, -4.843348e-15)
-bones/11/rotation = Quaternion(-0.00586615, 2.9130962e-09, -0.00050776056, 0.99998266)
-bones/11/skin_scale = Vector3(1, 1, 1)
+bones/11/rotation = Quaternion(0.003317742, -1.1875388e-07, 0.00028717658, 0.9999945)
 bones/12/position = Vector3(5.493561e-11, 0.2687965, -1.0703517e-09)
-bones/12/rotation = Quaternion(-0.014420725, -0.03133386, -0.0007938137, 0.9994046)
+bones/12/rotation = Quaternion(-0.007670877, -0.031339724, -0.0004222843, 0.9994793)
 bones/12/scale = Vector3(0.9999999, 0.99999994, 0.99999994)
-bones/12/skin_scale = Vector3(1, 1, 1)
 bones/13/position = Vector3(0.21200734, 0.13413215, 8.288771e-08)
-bones/13/rotation = Quaternion(-0.5398697, -0.10528593, -0.761741, 0.3423539)
+bones/13/rotation = Quaternion(-0.5342242, -0.11442411, -0.77062315, 0.32810304)
 bones/13/scale = Vector3(0.9999992, 0.9999991, 0.99999964)
-bones/13/skin_scale = Vector3(1, 1, 1)
 bones/14/position = Vector3(3.3527613e-08, 0.24189745, -7.8231096e-08)
-bones/14/rotation = Quaternion(-3.152174e-08, -7.316258e-08, -0.37872326, 0.92551005)
+bones/14/rotation = Quaternion(-3.017243e-08, -7.3729296e-08, -0.36165777, 0.93231094)
 bones/14/scale = Vector3(1.0000006, 1, 1)
-bones/14/skin_scale = Vector3(1, 1, 1)
 bones/15/position = Vector3(-3.7252903e-09, 0.26004395, -2.7939677e-08)
 bones/15/rotation = Quaternion(-3.726616e-09, -2.7949621e-08, 0.0266581, 0.99964464)
-bones/15/skin_scale = Vector3(1, 1, 1)
 bones/16/position = Vector3(-1.1175871e-08, 0.07382591, 8.195639e-08)
-bones/16/rotation = Quaternion(-0.22041842, -0.34277084, 0.17821726, 0.89563525)
+bones/16/rotation = Quaternion(-0.22184789, -0.34537765, 0.18374147, 0.89316124)
 bones/16/scale = Vector3(0.99999964, 1, 1.0000004)
-bones/16/skin_scale = Vector3(1, 1, 1)
 bones/17/position = Vector3(-2.0167924e-08, 0.09612518, -0.05750004)
-bones/17/rotation = Quaternion(0.002575694, 0.002574895, -0.6977052, 0.7163759)
+bones/17/rotation = Quaternion(0.0003713701, 0.00037133074, -0.7056986, 0.70851195)
 bones/17/scale = Vector3(1, 1.0000001, 1.0000001)
-bones/17/skin_scale = Vector3(1, 1, 1)
 bones/18/position = Vector3(-0.21200734, 0.13413222, 8.4750354e-08)
-bones/18/rotation = Quaternion(-0.5662033, 0.032042585, 0.72768474, 0.38582653)
+bones/18/rotation = Quaternion(-0.56140906, 0.04469322, 0.73557115, 0.37650704)
 bones/18/scale = Vector3(0.9999992, 0.9999988, 0.9999998)
-bones/18/skin_scale = Vector3(1, 1, 1)
 bones/19/position = Vector3(-1.15484e-07, 0.24189739, -6.7055225e-08)
-bones/19/rotation = Quaternion(9.228985e-09, 4.7468752e-08, 0.39158028, 0.920144)
+bones/19/rotation = Quaternion(8.390463e-09, 4.9577654e-08, 0.37864405, 0.9255424)
 bones/19/scale = Vector3(1.0000006, 0.9999998, 1)
-bones/19/skin_scale = Vector3(1, 1, 1)
 bones/20/position = Vector3(0, 0.26004392, -3.9115548e-08)
 bones/20/rotation = Quaternion(-7.453233e-09, 3.7266155e-09, -0.026658103, 0.99964464)
 bones/20/scale = Vector3(0.99999994, 0.99999994, 1)
-bones/20/skin_scale = Vector3(1, 1, 1)
 bones/21/position = Vector3(-1.1175871e-08, 0.073825866, -1.6763806e-08)
-bones/21/rotation = Quaternion(-0.2107673, 0.37969235, -0.13155648, 0.8911251)
+bones/21/rotation = Quaternion(-0.21216355, 0.38335702, -0.1389972, 0.8880901)
 bones/21/scale = Vector3(0.9999995, 0.99999994, 1.0000005)
-bones/21/skin_scale = Vector3(1, 1, 1)
 bones/22/position = Vector3(4.6679176e-09, 0.096125185, -0.05750003)
-bones/22/rotation = Quaternion(0.00242855, -0.0024277726, 0.6982511, 0.71584463)
+bones/22/rotation = Quaternion(0.00037137035, -0.00037133048, 0.7056986, 0.70851195)
 bones/22/scale = Vector3(1, 1, 1)
-bones/22/skin_scale = Vector3(1, 1, 1)
 
 [node name="BackAttachment" type="BoneAttachment3D" parent="rogue/Rig_Medium/Skeleton3D" index="0" unique_id=1769052637]
 bone_name = "spine"
@@ -189,31 +167,31 @@ bone_idx = 10
 [node name="quiver" parent="rogue/Rig_Medium/Skeleton3D/BackAttachment" unique_id=1475144671 instance=ExtResource("7_4r5pv")]
 transform = Transform3D(-0.8550611, -0.5110654, 0.08765434, -0.48883405, 0.8508783, 0.19247878, -0.17295235, 0.1217326, -0.97737885, 0.0047043986, 0.29642367, -0.47509605)
 
-[node name="quiver" parent="rogue/Rig_Medium/Skeleton3D/BackAttachment/quiver" index="0" unique_id=324046633]
+[node name="quiver" parent="rogue/Rig_Medium/Skeleton3D/BackAttachment/quiver" index="0" unique_id=145526209]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_ArmLeft" parent="rogue/Rig_Medium/Skeleton3D" index="1" unique_id=714946365]
+[node name="RogueHooded_ArmLeft" parent="rogue/Rig_Medium/Skeleton3D" index="1" unique_id=164641429]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_ArmRight" parent="rogue/Rig_Medium/Skeleton3D" index="2" unique_id=17470271]
+[node name="RogueHooded_ArmRight" parent="rogue/Rig_Medium/Skeleton3D" index="2" unique_id=1325921965]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_Body" parent="rogue/Rig_Medium/Skeleton3D" index="3" unique_id=1174981281]
+[node name="RogueHooded_Body" parent="rogue/Rig_Medium/Skeleton3D" index="3" unique_id=287581058]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_Cape" parent="rogue/Rig_Medium/Skeleton3D" index="4" unique_id=1381034365]
+[node name="RogueHooded_Cape" parent="rogue/Rig_Medium/Skeleton3D" index="4" unique_id=1038398023]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_Head" parent="rogue/Rig_Medium/Skeleton3D" index="5" unique_id=1830532606]
+[node name="RogueHooded_Head" parent="rogue/Rig_Medium/Skeleton3D" index="5" unique_id=1144785212]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_LegLeft" parent="rogue/Rig_Medium/Skeleton3D" index="6" unique_id=2123337813]
+[node name="RogueHooded_LegLeft" parent="rogue/Rig_Medium/Skeleton3D" index="6" unique_id=1121113159]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_LegRight" parent="rogue/Rig_Medium/Skeleton3D" index="7" unique_id=2121465250]
+[node name="RogueHooded_LegRight" parent="rogue/Rig_Medium/Skeleton3D" index="7" unique_id=1293495440]
 surface_material_override/0 = ExtResource("6_jej6c")
 
-[node name="RogueHooded_Mask" parent="rogue/Rig_Medium/Skeleton3D" index="8" unique_id=121097469]
+[node name="RogueHooded_Mask" parent="rogue/Rig_Medium/Skeleton3D" index="8" unique_id=1182415246]
 surface_material_override/0 = ExtResource("6_jej6c")
 
 [node name="RightHandAttachment" type="BoneAttachment3D" parent="rogue/Rig_Medium/Skeleton3D" index="9" unique_id=205586185]
@@ -227,7 +205,7 @@ script = ExtResource("9_i4ail")
 hit_magnitude = 1000.0
 hit_particles_scene = ExtResource("9_jej6c")
 
-[node name="sword_1handed" parent="rogue/Rig_Medium/Skeleton3D/RightHandAttachment/Sword" index="0" unique_id=1255546353]
+[node name="sword_1handed" parent="rogue/Rig_Medium/Skeleton3D/RightHandAttachment/Sword" index="0" unique_id=891765637]
 surface_material_override/0 = ExtResource("6_jej6c")
 
 [node name="Hitbox" type="Node3D" parent="rogue/Rig_Medium/Skeleton3D/RightHandAttachment/Sword" unique_id=910713355 node_paths=PackedStringArray("area_3d")]

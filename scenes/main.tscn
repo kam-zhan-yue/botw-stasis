@@ -77,56 +77,66 @@ shadow_enabled = true
 [node name="overworld_environment" parent="." unique_id=1623857444 instance=ExtResource("9_jkv2x")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
 
-[node name="Rocks" parent="overworld_environment" index="0" unique_id=82971473]
-surface_material_override/0 = ExtResource("10_jbj1t")
-
-[node name="Rocks2" parent="overworld_environment" index="1" unique_id=397527474]
-surface_material_override/0 = ExtResource("10_jbj1t")
-
-[node name="Floor" parent="overworld_environment" index="2" unique_id=373053055]
+[node name="Floor" parent="overworld_environment" index="0" unique_id=1857832365]
 surface_material_override/0 = ExtResource("11_muem4")
 
-[node name="CollisionShape3D" parent="overworld_environment/Floor/StaticBody3D" parent_id_path=PackedInt32Array(1623857444, 1223804933) index="0" unique_id=2092216112]
+[node name="CollisionShape3D" parent="overworld_environment/Floor/StaticBody3D" parent_id_path=PackedInt32Array(1623857444, 467479379) index="0" unique_id=1335355570]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0.049964905, 0.13054276, 0.038101196)
 
-[node name="Tunnel" parent="overworld_environment" index="3" unique_id=1351556138]
+[node name="Rocks2" parent="overworld_environment" index="1" unique_id=2019612282]
+surface_material_override/0 = ExtResource("10_jbj1t")
+
+[node name="Rocks" parent="overworld_environment" index="2" unique_id=575709424]
+surface_material_override/0 = ExtResource("10_jbj1t")
+
+[node name="Tunnel" parent="overworld_environment" index="3" unique_id=1569508646]
 surface_material_override/0 = ExtResource("10_jbj1t")
 
 [node name="Player" parent="." unique_id=1401220595 instance=ExtResource("5_tipki")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.4242377, 18.348888)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7279754, -6.424238, 9.314669)
 
-[node name="Skeleton3D" parent="Player/rogue/Rig_Medium" parent_id_path=PackedInt32Array(1401220595, 391467329, 302379434) index="0" unique_id=569228848]
-bones/1/position = Vector3(-2.3665827e-30, 0.38526306, 0)
-bones/1/rotation = Quaternion(0.0038670963, 0.043158736, 0.00016704903, 0.99906075)
-bones/2/rotation = Quaternion(0.9897703, 0.05765617, 0.07129034, 0.10930881)
-bones/3/rotation = Quaternion(0.32269192, 5.296845e-08, -1.7934173e-07, 0.94650406)
-bones/4/rotation = Quaternion(-0.5630889, -0.11251307, 0.047511768, 0.8173215)
-bones/6/rotation = Quaternion(0.9954528, -0.030883444, 0.031057473, 0.08458954)
-bones/7/rotation = Quaternion(0.33323744, -5.1380855e-08, 1.9355176e-07, 0.94284296)
-bones/8/rotation = Quaternion(-0.5915719, 0.114017084, -0.013768955, 0.79803085)
-bones/10/rotation = Quaternion(0.010957525, 1.3863368e-09, 0.0009484588, 0.99993956)
-bones/11/rotation = Quaternion(-0.004676935, -1.13305575e-07, -0.00040482523, 0.99998903)
-bones/12/rotation = Quaternion(-0.016091978, -0.031331852, -0.000885791, 0.99937916)
-bones/13/rotation = Quaternion(-0.5387358, -0.104314156, -0.7641745, 0.3389981)
-bones/14/rotation = Quaternion(-3.1312208e-08, -7.3252494e-08, -0.37607267, 0.92659026)
-bones/16/rotation = Quaternion(-0.22063792, -0.34323764, 0.17925134, 0.89519596)
-bones/17/rotation = Quaternion(0.0021654493, 0.002165435, -0.699121, 0.71499676)
-bones/18/rotation = Quaternion(-0.5652549, 0.03452252, 0.7288492, 0.38480398)
-bones/19/rotation = Quaternion(8.8442516e-09, 4.817447e-08, 0.3893405, 0.92109394)
-bones/21/rotation = Quaternion(-0.21091796, 0.38015467, -0.13256565, 0.8907427)
-bones/22/rotation = Quaternion(0.0021654544, -0.0021654323, 0.699121, 0.71499676)
+[node name="Skeleton3D" parent="Player/rogue/Rig_Medium" parent_id_path=PackedInt32Array(1401220595, 391467329, 119850452) index="0" unique_id=1526496285]
+bones/1/position = Vector3(-2.3665827e-30, 0.38683355, 0)
+bones/1/rotation = Quaternion(0.0030103475, 0.04315838, 0.00013004156, 0.99906373)
+bones/2/rotation = Quaternion(0.99038464, 0.057740826, 0.07111737, 0.103666306)
+bones/3/rotation = Quaternion(0.30999452, 5.5364097e-08, -1.7861672e-07, 0.9507383)
+bones/4/rotation = Quaternion(-0.5560683, -0.11293902, 0.046266437, 0.82212675)
+bones/6/rotation = Quaternion(0.99590534, -0.030569302, 0.03115794, 0.079166986)
+bones/7/rotation = Quaternion(0.320617, -5.3960974e-08, 1.9284835e-07, 0.94720894)
+bones/8/rotation = Quaternion(-0.58461165, 0.114144765, -0.012648511, 0.803144)
+bones/10/rotation = Quaternion(0.008426884, 1.6947207e-09, 0.00072941236, 0.99996424)
+bones/11/rotation = Quaternion(-0.002449317, -3.0665893e-07, -0.00021200806, 0.999997)
+bones/12/rotation = Quaternion(-0.008736721, -0.03133902, -0.00048095515, 0.99947053)
+bones/13/rotation = Quaternion(-0.5377482, -0.10730211, -0.7658469, 0.3358446)
+bones/14/rotation = Quaternion(-3.1003292e-08, -7.338377e-08, -0.3721653, 0.92816645)
+bones/16/rotation = Quaternion(-0.2209477, -0.3438449, 0.1805665, 0.894622)
+bones/17/rotation = Quaternion(0.0016653329, 0.0016653511, -0.7009737, 0.71318334)
+bones/18/rotation = Quaternion(-0.5642039, 0.03731956, 0.73071885, 0.38253248)
+bones/19/rotation = Quaternion(1.037225e-08, 4.6129358e-08, 0.38644132, 0.92231405)
+bones/21/rotation = Quaternion(-0.2111657, 0.3811436, -0.13437329, 0.88999015)
+bones/22/rotation = Quaternion(0.0016653388, -0.0016653559, 0.7009737, 0.71318334)
 
 [node name="ShoulderTarget" type="Node3D" parent="Player" unique_id=1495785243]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1523952, 1.3844544, -1.4770064)
 
 [node name="Boulder" parent="." unique_id=1052606398 instance=ExtResource("7_o6xl0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.341567, 21.368359)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3818521, -4.3415675, 14.162406)
+mass = 200.0
+flash_interval_curve = SubResource("Curve_ya4ey")
+
+[node name="Boulder2" parent="." unique_id=1490057270 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.284501, -4.3415675, 16.899292)
+mass = 200.0
+flash_interval_curve = SubResource("Curve_ya4ey")
+
+[node name="Boulder3" parent="." unique_id=1496563432 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.226716, -4.3415675, 14.683454)
 mass = 200.0
 flash_interval_curve = SubResource("Curve_ya4ey")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=589367419]
 physics_interpolation_mode = 1
-transform = Transform3D(-1, 0, 0, 0, 0.9723699, 0.2334453, 0, 0.2334453, -0.9723699, 0, -3.9889016, 15.431778)
+transform = Transform3D(-1, 0, 0, 0, 0.9723699, 0.23344533, 0, 0.23344533, -0.9723699, 1.7279754, -3.988902, 6.3975587)
 top_level = true
 attributes = SubResource("CameraAttributesPractical_14a1q")
 
@@ -142,13 +152,10 @@ follow_damping = true
 follow_distance = 3.0
 vertical_rotation_offset = 2.905973204570558
 spring_length = 3.0
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
-align_rotation_with_view = Callable()
 metadata/_custom_type_script = "uid://csjccrhj5wnx7"
 
 [node name="ShoulderCamera" type="Node3D" parent="Camera3D" unique_id=1821949531 node_paths=PackedStringArray("follow_target")]
-transform = Transform3D(1, 0, 0, 0, 0.99999994, 1.4901161e-07, 0, -1.4901161e-07, 0.99999994, 0.695, 2.3841858e-07, -1.5)
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 4.0233135e-07, 0, -4.172325e-07, 1, 0.69499993, 9.536743e-07, -1.4999995)
 script = ExtResource("15_tel4y")
 follow_mode = 6
 follow_target = NodePath("../../Player")
@@ -159,9 +166,6 @@ follow_damping_value = Vector3(0, 0, 0)
 follow_distance = 1.5
 vertical_rotation_offset = 2.905973204570558
 spring_length = 1.5
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
-align_rotation_with_view = Callable()
 metadata/_custom_type_script = "uid://csjccrhj5wnx7"
 
 [node name="PhantomCameraHost" type="Node" parent="Camera3D" unique_id=22873305]
